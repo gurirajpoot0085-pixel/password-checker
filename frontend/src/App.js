@@ -19,7 +19,7 @@ function App() {
 
   useEffect(() => {
     fetchStats();
-  }, []);
+  }, [fetchStats]);
 
   const fetchStats = async () => {
     try {
